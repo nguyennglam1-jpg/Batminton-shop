@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng nhập - BADMINTON SHOP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-box">
+            <h2>ĐĂNG NHẬP</h2>
+            <p>Chào mừng bạn đến với BADMINTON SHOP</p>
+
+            <form id="formDangNhap">
+                <input type="email" id="email" placeholder="Email" required>
+                <input type="password" id="matKhau" placeholder="Mật khẩu" required>
+                <button type="submit">Đăng nhập</button>
+            </form>
+
+            <p id="thongBao"></p>
+            <p>Chưa có tài khoản? <a href="dang-ky.html">Đăng ký</a></p>
+            <a href="index.html">Quay lại trang chủ</a>
+        </div>
+    </div>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+    <script src="firebase-config.js"></script>
+    <script src="auth.js"></script>
+</body>
+</html>
