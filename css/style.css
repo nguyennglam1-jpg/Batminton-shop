@@ -56,3 +56,64 @@ button:hover {
     margin-top: 20px;
     line-height: 1.5;
 }
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f3f4f6;
+}
+
+.auth-box {
+    width: 380px;
+    max-width: 90%;
+    padding: 35px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.auth-box h2 {
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.auth-box p {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.auth-box input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.auth-box button {
+    width: 100%;
+    padding: 12px;
+    background: #176b45;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.auth-box button:hover {
+    background: #105537;
+}
+
+.auth-box a {
+    color: #176b45;
+    text-decoration: none;
+}
+
+#thongBao {
+    margin-top: 15px;
+    color: #d12b2b;
+    overflow-wrap: anywhere;
+}
