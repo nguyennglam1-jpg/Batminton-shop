@@ -1,3 +1,4 @@
+
 let formDangKy = document.getElementById("formDangKy");
 let formDangNhap = document.getElementById("formDangNhap");
 let thongBao = document.getElementById("thongBao");
@@ -35,13 +36,23 @@ if (formDangKy) {
             });
 
             thongBao.innerText = "Đăng ký thành công!";
+
             setTimeout(function() {
                 window.location.href = "index.html";
             }, 1500);
 
         } catch (loi) {
             console.log(loi);
-            thongBao.innerText = "Đăng ký thất bại: " + loi.message;
+
+            if (loi.code == "auth/email-already-in-use") {
+                thongBao.innerText = "Email này đã được đăng ký!";
+            } else if (loi.code == "auth/invalid-email") {
+                thongBao.innerText = "Email không hợp lệ!";
+            } else if (loi.code == "auth/weak-password") {
+                thongBao.innerText = "Mật khẩu quá yếu!";
+            } else {
+                thongBao.innerText = "Đăng ký thất bại: " + loi.message;
+            }
         }
     });
 }
@@ -54,7 +65,7 @@ if (formDangNhap) {
         let matKhau = document.getElementById("matKhau").value;
 
         try {
-            let ketQua = await auth.signInWithEmailAndPassword(email, matKhau);
+            await auth.signInWithEmailAndPassword(email, matKhau);
 
             thongBao.innerText = "Đăng nhập thành công!";
 
@@ -68,3 +79,4 @@ if (formDangNhap) {
         }
     });
 }
+

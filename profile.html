@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - BADMINTON SHOP</title>
+    <link rel="stylesheet" href="css/profile.css">
+</head>
+<body>
+    <div class="profileContainer">
+        <div class="profileBox">
+            <a href="index.html" class="logo">BADMINTON SHOP</a>
+
+            <h2>THÔNG TIN CÁ NHÂN</h2>
+            <p class="moTa">Quản lý tài khoản của bạn</p>
+
+            <div class="avatarContainer">
+                <img id="avatar" src="" alt="Ảnh đại diện">
+                <label for="chonAnh">Thay đổi ảnh đại diện</label>
+                <input type="file" id="chonAnh" accept="image/*">
+            </div>
+
+            <form id="formProfile">
+                <div class="formGroup">
+                    <label for="hoTen">Họ và tên</label>
+                    <input type="text" id="hoTen" required>
+                </div>
+
+                <div class="formGroup">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required>
+                </div>
+
+                <p id="thongBao"></p>
+
+                <button type="submit">LƯU THAY ĐỔI</button>
+            </form>
+
+            <a href="index.html" class="quayLai">Quay lại trang chủ</a>
+        </div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-storage-compat.js"></script>
+    <script src="js/firebase-config.js"></script>
+    <script src="js/profile.js"></script>
+</body>
+</html>

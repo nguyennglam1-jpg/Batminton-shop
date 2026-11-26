@@ -5,26 +5,67 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BADMINTON SHOP</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header>
-        <h1>BADMINTON SHOP</h1>
-        <p>Thế giới vợt cầu lông dành cho bạn</p>
+        <div class="headerContainer">
+            <a href="index.html" class="logo">BADMINTON SHOP</a>
+
+            <nav class="menu">
+                <a href="index.html">Trang chủ</a>
+                <a href="#sanPham">Sản phẩm</a>
+                <a href="#gioiThieu">Giới thiệu</a>
+            </nav>
+
+            <div class="taiKhoan" id="khuVucTaiKhoan">
+                <a href="sigin.html" class="nutTaiKhoan">Đăng nhập</a>
+                <a href="register.html" class="nutTaiKhoan">Đăng ký</a>
+            </div>
+
+            <div class="gioHang">
+                <a href="cart.html" class="nutGioHang">
+                    Giỏ hàng
+                    <span id="soLuongGioHang">0</span>
+                </a>
+            </div>
+        </div>
     </header>
 
+    <section class="banner">
+        <div>
+            <h1>BADMINTON SHOP</h1>
+            <p>Chuyên cung cấp dụng cụ cầu lông chất lượng</p>
+            <a href="#sanPham">Khám phá sản phẩm</a>
+        </div>
+    </section>
+
     <main>
-        <h2>Kiểm tra kết nối Firebase</h2>
-        <button onclick="kiemTraFirebase()">Kiểm tra kết nối</button>
-        <p id="thongBao">Chưa kiểm tra kết nối.</p>
+        <section id="sanPham" class="sanPham">
+            <h2>SẢN PHẨM NỔI BẬT</h2>
+
+            <div class="timKiem">
+                <input type="text" id="timKiem" placeholder="Tìm kiếm sản phẩm...">
+            </div>
+
+            <div class="danhSachSanPham" id="danhSachSanPham"></div>
+        </section>
+
+        <section id="gioiThieu" class="gioiThieu">
+            <h2>VỀ BADMINTON SHOP</h2>
+            <p>BADMINTON SHOP cung cấp các sản phẩm cầu lông chất lượng.</p>
+        </section>
     </main>
 
-    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
-    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
-    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
-    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-storage-compat.js"></script>
+    <footer>
+        <p>© 2026 BADMINTON SHOP</p>
+    </footer>
 
-    <script src="firebase-config.js"></script>
-    <script src="script.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+    <script src="js/firebase-config.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/products.js"></script>
 </body>
 </html>

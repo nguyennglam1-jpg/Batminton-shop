@@ -1,15 +1,50 @@
 
-async function kiemTraFirebase() {
-    let thongBao = document.getElementById("thongBao");
+let khuVucTaiKhoan = document.getElementById("khuVucTaiKhoan");
 
-    thongBao.innerText = "Đang kiểm tra...";
+firebase.auth().onAuthStateChanged(function(user) {
+    if (user) {
+        let ten = user.displayName || user.email || "Người dùng";
+        let chuCai = ten.charAt(0).toUpperCase();
 
-    try {
-        let ketQua = await db.collection("sanPham").limit(1).get();
+        khuVucTaiKhoan.innerHTML = "";
 
-        thongBao.innerText = "Kết nối Firebase thành công!";
-    } catch (loi) {
-        console.log(loi);
-        thongBao.innerText = "Kết nối thất bại! Hãy kiểm tra lại cấu hình Firebase và Rules.";
+        let avatarLink = document.createElement("a");
+        avatarLink.href = "profile.html";
+        avatarLink.className = "avatarLink";
+        avatarLink.title = "Thông tin cá nhân";
+
+        if (user.photoURL) {
+            let avatar = document.createElement("img");
+            avatar.src = user.photoURL;
+            avatar.alt = "Avatar";
+            avatar.className = "avatarNguoiDung";
+            avatarLink.appendChild(avatar);
+        } else {
+            let avatar = document.createElement("div");
+            avatar.className = "avatarChu";
+            avatar.innerText = chuCai;
+            avatarLink.appendChild(avatar);
+        }
+
+        khuVucTaiKhoan.appendChild(avatarLink);
+
+        let nutDangXuat = document.createElement("button");
+        nutDangXuat.className = "nutDangXuat";
+        nutDangXuat.innerText = "Đăng xuất";
+
+        nutDangXuat.onclick = function() {
+            firebase.auth().signOut().then(function() {
+                window.location.href = "index.html";
+            }).catch(function(error) {
+                alert("Đăng xuất thất bại: " + error.message);
+            });
+        };
+
+        khuVucTaiKhoan.appendChild(nutDangXuat);
+    } else {
+        khuVucTaiKhoan.innerHTML = `
+            <a href="sigin.html" class="nutTaiKhoan">Đăng nhập</a>
+            <a href="register.html" class="nutTaiKhoan">Đăng ký</a>
+        `;
     }
-}
+});

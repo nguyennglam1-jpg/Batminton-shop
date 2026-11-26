@@ -1,0 +1,175 @@
+
+* {
+    box-sizing:border-box;
+}
+
+body {
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#f5f7f6;
+    color:#333;
+}
+
+header {
+    background:#174b38;
+    padding:20px 5%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo {
+    color:white;
+    font-size:22px;
+    font-weight:bold;
+    text-decoration:none;
+}
+
+.quayLai {
+    color:white;
+    text-decoration:none;
+}
+
+main {
+    max-width:1100px;
+    margin:40px auto;
+    padding:0 20px;
+}
+
+h1 {
+    text-align:center;
+    color:#174b38;
+    margin-bottom:35px;
+}
+
+.cartContainer {
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:25px;
+    align-items:start;
+}
+
+.cartList {
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.cartItem {
+    background:white;
+    padding:18px;
+    border-radius:10px;
+    display:flex;
+    align-items:center;
+    gap:20px;
+    box-shadow:0 2px 10px #00000010;
+}
+
+.cartItem img {
+    width:100px;
+    height:100px;
+    object-fit:contain;
+}
+
+.cartInfo {
+    flex:1;
+}
+
+.cartInfo h3 {
+    color:#174b38;
+    margin:0 0 10px;
+}
+
+.cartInfo p {
+    color:#278653;
+    font-weight:bold;
+}
+
+.soLuong {
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-top:12px;
+}
+
+.soLuong button {
+    width:30px;
+    height:30px;
+    border:0;
+    background:#278653;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.xoaSanPham {
+    background:#d73535;
+    color:white;
+    border:0;
+    padding:9px 12px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.cartTotal {
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 2px 10px #00000010;
+}
+
+.cartTotal h2 {
+    color:#174b38;
+    margin-top:0;
+}
+
+.tongTien {
+    display:flex;
+    justify-content:space-between;
+    padding:20px 0;
+    border-top:1px solid #ddd;
+    border-bottom:1px solid #ddd;
+}
+
+.tongTien strong {
+    color:#278653;
+    font-size:18px;
+}
+
+#nutThanhToan {
+    width:100%;
+    padding:14px;
+    margin-top:20px;
+    background:#278653;
+    color:white;
+    border:0;
+    border-radius:5px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+#nutThanhToan:hover {
+    background:#174b38;
+}
+
+.gioHangTrong {
+    background:white;
+    padding:30px;
+    text-align:center;
+    border-radius:10px;
+}
+
+@media (max-width:750px) {
+    .cartContainer {
+        grid-template-columns:1fr;
+    }
+
+    .cartItem {
+        flex-wrap:wrap;
+    }
+
+    .cartItem img {
+        width:80px;
+        height:80px;
+    }
+}

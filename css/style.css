@@ -1,119 +1,297 @@
 
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+    box-sizing:border-box;
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f5f5f5;
-    color: #333;
+    margin:0;
+    padding:0;
+    font-family:Arial,sans-serif;
+    background:#f5f7f6;
+    color:#333;
 }
 
 header {
-    background-color: #252525;
-    color: white;
-    text-align: center;
-    padding: 35px 15px;
+    width:100%;
+    background:#174b38;
+    color:white;
 }
 
-header h1 {
-    font-size: 32px;
-    margin-bottom: 10px;
+.headerContainer {
+    width:100%;
+    min-height:75px;
+    display:flex;
+    align-items:center;
+    padding:12px 5%;
+    gap:30px;
 }
 
-main {
-    width: 90%;
-    max-width: 600px;
-    margin: 50px auto;
-    padding: 30px;
-    background-color: white;
-    border-radius: 10px;
-    text-align: center;
-    box-shadow: 0 3px 12px #00000015;
+.headerContainer .logo {
+    color:white;
+    font-size:22px;
+    font-weight:bold;
+    text-decoration:none;
+    white-space:nowrap;
 }
 
-main h2 {
-    margin-bottom: 25px;
+.menu {
+    display:flex;
+    align-items:center;
+    gap:25px;
 }
 
-button {
-    background-color: #287a50;
-    color: white;
-    border: none;
-    padding: 13px 25px;
-    border-radius: 6px;
-    cursor: pointer;
-    font-size: 16px;
+.menu a {
+    color:white;
+    text-decoration:none;
+    font-size:15px;
 }
 
-button:hover {
-    background-color: #1c5e3b;
+.menu a:hover {
+    color:#a8e6bd;
 }
 
-#thongBao {
-    margin-top: 20px;
-    line-height: 1.5;
-}
-.auth-container {
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    background: #f3f4f6;
+.taiKhoan {
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-left:auto;
 }
 
-.auth-box {
-    width: 380px;
-    max-width: 90%;
-    padding: 35px;
-    background: white;
-    border-radius: 10px;
-    box-shadow: 0 2px 15px rgba(0,0,0,0.1);
-    text-align: center;
+.nutTaiKhoan {
+    color:white;
+    text-decoration:none;
+    padding:9px 14px;
+    border:1px solid white;
+    border-radius:5px;
 }
 
-.auth-box h2 {
-    color: #222;
-    margin-bottom: 10px;
+.nutTaiKhoan:hover {
+    background:white;
+    color:#174b38;
 }
 
-.auth-box p {
-    color: #666;
-    margin-bottom: 20px;
+.avatarLink {
+    display:flex;
+    align-items:center;
+    text-decoration:none;
 }
 
-.auth-box input {
-    width: 100%;
-    padding: 12px;
-    margin-bottom: 15px;
-    border: 1px solid #ddd;
-    border-radius: 5px;
-    box-sizing: border-box;
+.avatarNguoiDung {
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    object-fit:cover;
+    border:2px solid white;
 }
 
-.auth-box button {
-    width: 100%;
-    padding: 12px;
-    background: #176b45;
-    color: white;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
+.avatarChu {
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    background:white;
+    color:#174b38;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:bold;
 }
 
-.auth-box button:hover {
-    background: #105537;
+.nutDangXuat {
+    padding:10px 15px;
+    background:white;
+    color:#174b38;
+    border:0;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:14px;
 }
 
-.auth-box a {
-    color: #176b45;
-    text-decoration: none;
+.nutDangXuat:hover {
+    background:#dcefe3;
 }
 
-#thongBao {
-    margin-top: 15px;
-    color: #d12b2b;
-    overflow-wrap: anywhere;
+.gioHang {
+    display:flex;
+    align-items:center;
+    padding-left:25px;
+    margin-left:5px;
+    border-left:1px solid #ffffff70;
+    white-space:nowrap;
+}
+
+.nutGioHang {
+    color:white;
+    text-decoration:none;
+}
+
+#soLuongGioHang {
+    display:inline-block;
+    background:white;
+    color:#174b38;
+    padding:4px 8px;
+    border-radius:50%;
+    font-weight:bold;
+}
+
+.banner {
+    min-height:350px;
+    background:linear-gradient(135deg,#123b2b,#278653);
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:30px;
+}
+
+.banner h1 {
+    font-size:40px;
+    margin:0 0 15px;
+}
+
+.banner p {
+    font-size:17px;
+    margin-bottom:30px;
+}
+
+.banner a {
+    display:inline-block;
+    background:white;
+    color:#17653c;
+    padding:12px 25px;
+    border-radius:5px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.banner a:hover {
+    background:#dcefe3;
+}
+
+.sanPham {
+    padding:50px 5%;
+}
+
+.sanPham h2,
+.gioiThieu h2 {
+    text-align:center;
+    color:#174b38;
+    margin-bottom:30px;
+}
+
+.timKiem {
+    max-width:500px;
+    margin:0 auto 30px;
+}
+
+#timKiem {
+    width:100%;
+    padding:13px;
+    border:1px solid #ccc;
+    border-radius:6px;
+    font-size:15px;
+    outline:none;
+}
+
+#timKiem:focus {
+    border-color:#278653;
+}
+
+.danhSachSanPham {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.sanPhamItem {
+    background:white;
+    padding:15px;
+    border-radius:10px;
+    box-shadow:0 3px 12px #00000010;
+    text-align:center;
+}
+
+.sanPhamItem img {
+    width:100%;
+    height:200px;
+    object-fit:contain;
+}
+
+.sanPhamItem h3 {
+    color:#174b38;
+    font-size:17px;
+}
+
+.sanPhamItem p {
+    color:#278653;
+    font-weight:bold;
+}
+
+.sanPhamItem button {
+    width:100%;
+    padding:11px;
+    border:0;
+    border-radius:5px;
+    background:#278653;
+    color:white;
+    cursor:pointer;
+}
+
+.sanPhamItem button:hover {
+    background:#174b38;
+}
+
+.gioiThieu {
+    background:white;
+    padding:45px 10%;
+    text-align:center;
+    line-height:1.7;
+}
+
+footer {
+    background:#174b38;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media (max-width:750px) {
+    .headerContainer {
+        flex-wrap:wrap;
+        gap:15px;
+    }
+
+    .menu {
+        order:3;
+        width:100%;
+        justify-content:center;
+        gap:18px;
+    }
+
+    .taiKhoan {
+        margin-left:auto;
+    }
+
+    .gioHang {
+        padding-left:12px;
+    }
+
+    .banner h1 {
+        font-size:30px;
+    }
+}
+
+@media (max-width:450px) {
+    .headerContainer {
+        padding:12px;
+    }
+
+    .headerContainer .logo {
+        font-size:18px;
+    }
+
+    .nutTaiKhoan {
+        padding:8px;
+        font-size:12px;
+    }
 }
