@@ -173,3 +173,8 @@ h1 {
         height:80px;
     }
 }
+header {
+    position:sticky;
+    top:0;
+    z-index:1000;
+}

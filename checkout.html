@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thanh toán - BADMINTON SHOP</title>
+    <link rel="stylesheet" href="css/checkout.css">
+</head>
+<body>
+    <header>
+        <h2>BADMINTON SHOP</h2>
+        <a href="cart.html">Quay lại giỏ hàng</a>
+    </header>
+    <main>
+        <h1>Thanh toán đơn hàng</h1>
+        <div class="checkoutContainer">
+            <section class="thongTin">
+                <h2>Thông tin nhận hàng</h2>
+                <form id="formThanhToan">
+                    <label>Họ và tên</label>
+                    <input type="text" id="hoTen" required>
+                    <label>Số điện thoại</label>
+                    <input type="tel" id="soDienThoai" required>
+                    <label>Địa chỉ nhận hàng</label>
+                    <textarea id="diaChi" required></textarea>
+                    <label>Ghi chú</label>
+                    <textarea id="ghiChu"></textarea>
+                    <p id="thongBao"></p>
+                    <button type="submit" id="nutDatHang">Xác nhận đặt hàng</button>
+                </form>
+            </section>
+            <section class="donHang">
+                <h2>Đơn hàng của bạn</h2>
+                <div id="danhSachXacNhan"></div>
+                <div class="tongTien">
+                    <span>Tổng thanh toán:</span>
+                    <strong id="tongTien">0đ</strong>
+                </div>
+            </section>
+        </div>
+        <div id="ketQua"></div>
+    </main>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+    <script src="js/firebase-config.js"></script>
+    <script src="js/checkout.js"></script>
+</body>
+</html>
